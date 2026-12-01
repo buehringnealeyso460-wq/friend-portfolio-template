@@ -1,0 +1,28 @@
+.image-layout{display:grid;gap:3.5rem}
+.orientation-group{display:grid;gap:1rem}
+.orientation-heading{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:.88rem;letter-spacing:.08em}
+.orientation-heading h4{margin:0;color:var(--ink);font-size:1rem;font-weight:650}
+.orientation-grid{display:grid;align-items:start;gap:1.5rem 1rem}
+.portrait-grid{grid-template-columns:repeat(auto-fill,minmax(175px,1fr))}
+.landscape-grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.orientation-grid .card{grid-column:auto;width:100%;margin:0}
+.orientation-grid .media{border-radius:9px}
+.portrait-grid .card:nth-child(n) .media{aspect-ratio:9/16}
+.landscape-grid .card:nth-child(n) .media{aspect-ratio:16/10}
+.orientation-grid .caption{font-size:.9rem;padding-top:.58rem}
+.orientation-grid .caption b{font-weight:560;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.orientation-grid .caption small{white-space:nowrap}
+.orientation-grid img{background:#24242b}
+.orientation-grid picture{display:block;width:100%;height:100%}
+.compact-video-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.25rem}
+.compact-video-grid .card:nth-child(n){grid-column:auto;width:100%;margin:0}
+.compact-video-grid .card:nth-child(n) .media{aspect-ratio:16/9;border-radius:10px}
+.compact-video-grid .caption{min-height:2.6rem;font-size:.9rem;padding-top:.65rem}
+.compact-video-grid .caption b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.media img{content-visibility:auto}
+.image-skeleton{background:linear-gradient(100deg,#24242b 35%,#303039 50%,#24242b 65%);background-size:300% 100%;animation:shimmer 1.5s infinite}
+@keyframes shimmer{to{background-position:-100% 0}}
+@media(max-width:900px){.compact-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.image-layout{gap:2.6rem}.portrait-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem .75rem}.landscape-grid{grid-template-columns:1fr;gap:1.3rem}.compact-video-grid{display:grid;grid-template-columns:1fr;gap:1.5rem}.compact-video-grid .card:nth-child(n){grid-column:auto;margin:0}.orientation-grid .caption{display:grid;gap:.1rem}.orientation-grid .caption small{font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){.image-skeleton{animation:none}}
+.viewer-image{display:grid;justify-items:center;gap:.8rem}.viewer-image a{padding:.45rem .9rem;border:1px solid #ffffff45;border-radius:99px;color:#fff;font-size:.88rem}.viewer-image a:hover{background:#ffffff18}
