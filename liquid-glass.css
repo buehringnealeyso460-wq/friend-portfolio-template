@@ -1,0 +1,45 @@
+/* Liquid-glass art direction for the public portfolio. */
+:root{--paper:#f8fbff;--ink:#f8fbff;--muted:#b7c8d9;--line:#ffffff3b;--accent:#b5e8ff;--header-height:96px;--footer-height:112px}
+html{background:#152840}
+body{background:#152840;color:#f8fbff}
+body::before,.ambient-canvas,.cursor-aura{display:none}
+.portfolio-shell{isolation:isolate;background:#152840}
+.portfolio-shell::before{content:"";position:absolute;inset:-4%;z-index:-2;background:url('liquid-cover.jpg') center center/cover no-repeat;transform-origin:58% 48%;animation:liquidDrift 14s ease-in-out infinite alternate;pointer-events:none}
+.portfolio-shell::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(560px circle at var(--glow-x,70%) var(--glow-y,45%),#b1eaff1f,transparent 70%),linear-gradient(90deg,#07172c8c 0%,#0b1c3038 46%,#10243a17 100%),linear-gradient(180deg,#09182958 0%,transparent 25%,transparent 74%,#0a182a75 100%);pointer-events:none;animation:liquidGlow 8s ease-in-out infinite alternate}
+.site-header{top:20px;left:clamp(18px,3vw,52px);right:clamp(18px,3vw,52px);height:68px;padding:0 26px;border:1px solid #ffffff36;border-radius:20px;background:#d6ebff14;box-shadow:inset 0 1px #ffffff5c,0 16px 42px #0715292b;backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5)}
+.brand,.creative-label,.primary-nav a,.primary-nav button{color:#f8fbff;text-shadow:0 1px 12px #00152a75}
+.brand{font-weight:650;letter-spacing:-.035em}
+.creative-label{color:#dceaf5}
+.primary-nav{gap:7px;padding:5px;border:1px solid #ffffff2b;border-radius:999px;background:#f3fbff15}
+.primary-nav a,.primary-nav button{padding:8px 15px;border-radius:999px;font-weight:600}
+.primary-nav .is-current,.primary-nav a:hover,.primary-nav button:hover{background:#ffffff2c;color:#fff}
+.primary-nav .is-current::before{display:none}
+.featured-header,.featured-info,.featured-title-above,.title-fragment{color:#f8fbff;text-shadow:0 2px 22px #07172c9c}
+.featured-frame{border:1px solid #ffffff66;background:#c9e7f530;box-shadow:0 26px 90px #030d1d85,inset 0 1px #ffffff7a;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.featured-media,.featured-frame.is-portrait .featured-media img{background:#18344d}
+.peek,.deck-guide{border:1px solid #ffffff54;background:#d8efff24;box-shadow:inset 0 1px #ffffff50,0 16px 42px #06172a40;backdrop-filter:blur(20px) saturate(1.4);-webkit-backdrop-filter:blur(20px) saturate(1.4)}
+.peek::after,.deck-guide strong{color:#fff;text-shadow:0 1px 8px #06172aaa}
+.deck-guide small{color:#d4e8f8}
+.portfolio-controls{left:clamp(18px,3vw,52px);right:clamp(18px,3vw,52px);bottom:20px;height:72px;padding:14px 25px;border:1px solid #ffffff40;border-radius:20px;background:#cbeaff1d;box-shadow:inset 0 1px #ffffff55,0 18px 48px #07152956;backdrop-filter:blur(24px) saturate(1.5);-webkit-backdrop-filter:blur(24px) saturate(1.5)}
+.portfolio-controls button,.step-controls{color:#d6e5f1}
+.portfolio-controls button:hover,.portfolio-controls button.is-active,.deck-indicator{color:#fff}
+.filter-group button{border-radius:999px;padding:4px 8px}
+.filter-group button.is-active{background:#ffffff2b}
+.empty-state{inset:var(--header-height) auto var(--footer-height) clamp(24px,6vw,110px);display:flex;align-items:center;justify-content:center;width:min(380px,calc(100vw - 48px));height:fit-content;min-height:220px;margin:auto 0;padding:46px 38px;border:1px solid #ffffff58;border-radius:28px;background:linear-gradient(145deg,#f2fbff2c,#afdcff12);box-shadow:inset 0 1px #ffffff7a,0 24px 70px #05162d5c;backdrop-filter:blur(20px) saturate(1.4);-webkit-backdrop-filter:blur(20px) saturate(1.4);color:#f8fbff;font-size:1.15rem;font-weight:600;line-height:1.5;text-shadow:0 1px 10px #06172a88}
+.empty-state::before{content:"CJF  /  IMAGE COLLECTION";position:absolute;top:26px;left:38px;color:#d3e9f8;font-size:.65rem;font-weight:700;letter-spacing:.16em}
+.archive-heading,.catalog-section,.archive-row{border-color:#ffffff4a}
+.micro-label{color:#b5e8ff}
+.archive-intro,.about-view p,.orientation-group h2,.archive-index,.archive-year,.archive-category,.gallery-card-copy small{color:#d2e2ee}
+.archive-row:hover,.gallery-card,.archive-heading h1,.about-view h1,.archive-name,.catalog-section>header span{color:#fff}
+.archive-row:hover{background:#f4fbff1d}
+.catalog-empty{color:#d2e2ee}
+.text-button{border-color:#ffffff78;background:#ffffff26;color:#fff;backdrop-filter:blur(16px)}
+dialog{border-color:#ffffff55;background:#13283ceF;color:#fff;backdrop-filter:blur(25px)}
+.viewer-copy{color:#fff}
+[hidden]{display:none!important}
+@keyframes liquidDrift{from{transform:translate3d(-.7%,.3%,0) scale(1.035)}to{transform:translate3d(1.3%,-.8%,0) scale(1.105)}}
+@keyframes liquidGlow{from{opacity:.68}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.portfolio-shell::before,.portfolio-shell::after{animation:none}}
+@media(max-width:720px){:root{--header-height:86px;--footer-height:140px}.portfolio-shell{background-position:58% center}.site-header{top:12px;left:12px;right:12px;height:62px;padding:0 15px;border-radius:17px}.brand{font-size:1rem;max-width:calc(100vw - 135px);overflow:hidden;text-overflow:ellipsis}.primary-nav{padding:3px}.primary-nav a,.primary-nav button{padding:7px 10px}.portfolio-controls{left:12px;right:12px;bottom:12px;height:108px;padding:13px 16px;border-radius:17px}.empty-state{left:20px;right:20px;bottom:var(--footer-height);width:auto;min-height:170px;margin:auto 0;padding:50px 24px 26px;border-radius:23px;font-size:1rem}.empty-state::before{left:24px;top:23px}.featured-frame{border-radius:20px}}
+@media(max-height:700px) and (min-width:721px){:root{--header-height:84px;--footer-height:94px}.site-header{top:12px;height:60px}.portfolio-controls{bottom:12px;height:64px}.empty-state{min-height:170px}}
+
