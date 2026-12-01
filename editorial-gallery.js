@@ -111,6 +111,7 @@ function applyFilters() {
     return galleryState.mediaFilter === 'all' ? media === galleryState.homeDeck : galleryState.mediaFilter === media;
   });
   galleryState.index = Math.min(galleryState.index, Math.max(0, galleryState.filtered.length - 1));
+  document.body.classList.toggle('has-no-works', galleryState.filtered.length === 0);
   element('empty-state').hidden = galleryState.filtered.length > 0;
   element('slider-view').hidden = galleryState.view !== 'slider' || !galleryState.filtered.length;
   renderFeatured();
@@ -119,6 +120,7 @@ function applyFilters() {
 
 function showEmpty() {
   galleryState.filtered = [];
+  document.body.classList.add('has-no-works');
   element('slider-view').hidden = true;
   element('archive-view').hidden = true;
   element('empty-state').hidden = false;
@@ -421,3 +423,4 @@ element('slider-view').addEventListener('touchend', event => {
     switchHomeDeck(verticalDistance > 0 ? 'video' : 'image');
   } else if (Math.abs(distance) > 55) move(distance > 0 ? 1 : -1);
 }, { passive: true });
+

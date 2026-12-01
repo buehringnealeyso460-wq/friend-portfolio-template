@@ -33,6 +33,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #648f6a;outline-offset:4p
 .portfolio-controls button{padding:8px 11px;border-radius:999px;color:#6f8072;font-size:.75rem;transition:background .2s,color .2s}
 .portfolio-controls button:hover,.portfolio-controls button.is-active{background:#eaf2e9;color:#3b7043}
 .deck-indicator{color:#55795a;letter-spacing:.18em}.step-controls{color:#69796c;gap:10px}.filter-group{gap:3px}
+.has-no-works .step-controls{display:none}
 .archive-view,.about-view{scrollbar-color:#b7c9b9 transparent}
 .archive-heading{border-color:#dfe7df}.micro-label{color:#5f8b66;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
 .archive-heading h1,.about-view h1,.archive-name,.catalog-section>header span{color:#293b2d;font-family:"Noto Serif SC","Songti SC",Georgia,serif}
