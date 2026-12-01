@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="description" content="黄华修的 AI 视觉与影视作品集">
-  <meta name="theme-color" content="#11110f">
+  <meta name="theme-color" content="#ffffff">
   <title>黄华修的作品馆</title>
   <link rel="stylesheet" href="editorial.css?v=11">
-  <link rel="stylesheet" href="apple-public.css?v=1">
-  <link rel="stylesheet" href="liquid-glass.css?v=2">
+  <link rel="stylesheet" href="gallery-white.css?v=1">
 </head>
 <body>
   <canvas class="ambient-canvas" aria-hidden="true"></canvas>
@@ -22,6 +21,8 @@
     </nav>
   </header>
   <main id="work" class="portfolio-shell">
+    <img class="gallery-botanical gallery-botanical-left" src="botanical-sprig.svg" alt="" aria-hidden="true">
+    <img class="gallery-botanical gallery-botanical-right" src="botanical-sprig.svg" alt="" aria-hidden="true">
     <section class="slider-view" id="slider-view" aria-label="精选作品浏览器">
       <button class="deck-guide deck-guide-up" id="guide-to-images" type="button" hidden><span class="guide-line" aria-hidden="true"></span><small>向上浏览</small><strong>图片作品</strong></button>
       <button class="peek peek-previous" id="peek-previous" type="button" aria-label="上一件作品"></button>
@@ -45,7 +46,7 @@
       <div class="archive-list" id="archive-list"></div>
     </section>
     <section class="about-view" id="about-view" hidden aria-label="关于创作者"><span class="micro-label">ABOUT / 关于</span><h1 id="about-title">黄华修的作品馆</h1><p id="about-description"></p><button type="button" class="text-button" id="about-back">返回作品</button></section>
-    <div class="empty-state" id="empty-state" hidden>当前筛选条件下暂无作品</div>
+    <div class="empty-state" id="empty-state" hidden><span class="empty-eyebrow">THE GALLERY</span><strong>留一处空间，等待作品入展。</strong><span class="empty-detail">当前筛选条件下暂无作品</span></div>
   </main>
   <footer class="portfolio-controls">
     <div class="deck-indicator" id="deck-indicator">IMAGE COLLECTION</div>
@@ -61,7 +62,6 @@
   </dialog>
   <script defer src="ambient.js?v=3"></script>
   <script defer src="editorial-gallery.js?v=12"></script>
-  <script defer src="liquid-motion.js?v=1"></script>
 </body>
 </html>
 

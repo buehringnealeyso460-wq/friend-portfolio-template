@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 390" fill="none">
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9FBD99"/><stop offset="1" stop-color="#527C59"/></linearGradient>
+  </defs>
+  <path d="M55 384C124 298 142 208 190 28" stroke="#628A69" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M98 329C76 310 52 295 30 285M119 286C148 278 183 261 203 244M135 242C108 220 83 207 52 200M153 185C176 175 199 155 218 131M170 123C149 107 129 89 114 65" stroke="#7EA180" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M34 281C17 268 9 250 8 230c19 7 34 22 39 43 1 4-5 12-13 8ZM53 199C32 185 24 165 24 143c23 10 40 27 45 48 1 5-8 12-16 8ZM113 65C94 51 89 31 91 8c21 11 36 29 39 49 1 5-9 13-17 8ZM217 130c20-12 31-31 35-53-22 6-40 22-47 43-2 5 4 14 12 10ZM202 244c22-11 36-28 43-49-23 3-42 16-53 36-3 5 2 16 10 13Z" fill="url(#leaf)" opacity=".78"/>
+  <path d="M29 284C17 271 9 253 8 230M53 199c-17-16-25-35-29-56M113 65C99 46 93 27 91 8M217 130c17-15 29-34 35-53M202 244c18-13 33-30 43-49" stroke="#E1ECDC" stroke-width="1.2" opacity=".55"/>
+</svg>
+
