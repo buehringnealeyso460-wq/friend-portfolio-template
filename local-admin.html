@@ -10,7 +10,7 @@
   <style>.work-actions{display:flex;gap:8px}.work-actions button{padding:8px 12px}.edit-panel{margin:18px 0 24px}.edit-panel[hidden]{display:none}.edit-panel h3{margin-top:0}</style>
 </head>
 <body>
-  <header><div><div class="eyebrow">LOCAL GALLERY ADMIN</div><h1>本机网页管理台</h1><div class="muted">直接使用这台电脑现有的 GitHub 登录</div></div><a href="https://buehringnealeyso460-wq.github.io/ai-visual-gallery/" target="_blank">查看公开网站</a></header>
+  <header><div><div class="eyebrow">LOCAL GALLERY ADMIN</div><h1>本机网页管理台</h1><div class="muted">直接使用这台电脑现有的 GitHub 登录</div></div><a href="https://buehringnealeyso460-wq.github.io/friend-portfolio-template/" target="_blank">查看公开网站</a></header>
   <main>
     <section class="panel storage">
       <div class="storage-head"><div class="storage-title"><b>网站空间</b><button id="refreshStorage" type="button">立即刷新</button></div><span id="storageText" class="muted">正在读取……</span></div>
@@ -23,7 +23,7 @@
     <section id="works" class="panel tab-panel" hidden><h2>作品管理</h2><button id="refresh">刷新列表</button><div id="editPanel" class="upload-block edit-panel" hidden><h3>编辑作品信息</h3><input id="editId" type="hidden"><div class="grid"><label>标题<input id="editTitle"></label><label>年份<input id="editYear" inputmode="numeric"></label><label>分类<input id="editCategory"></label><label>制作方式<select id="editProduction"><option value="ai">AI 制作</option><option value="traditional">传统影视</option></select></label><label>视频类型<select id="editKind"><option value="image">图片</option><option value="short">短片</option><option value="long">长片</option></select></label><label id="editCoverField">更换视频封面（建议 16:9）<input id="editCover" type="file" accept="image/*"><span class="cover-help">不选择文件就保留当前封面</span></label><div class="wide" id="editCoverPreviewWrap"><img class="cover-preview" id="editCoverPreview" alt="当前视频封面"></div><label class="wide">作品说明<textarea id="editDescription"></textarea></label></div><button id="saveWork" class="primary">保存作品信息</button><button id="cancelEdit" type="button">取消</button><p id="editStatus" class="status"></p></div><section class="work-section"><div class="work-section-head"><h3>图片作品</h3><span class="work-count" id="imageWorkCount">0 件</span></div><div id="imageWorkList" class="works"></div></section><section class="work-section"><div class="work-section-head"><h3>视频作品</h3><span class="work-count" id="videoWorkCount">0 件</span></div><div id="videoWorkList" class="works"></div></section></section>
   </main>
   <script>
-    const $=id=>document.getElementById(id);const publicBase='https://buehringnealeyso460-wq.github.io/ai-visual-gallery/';let gallery;let storageLoading=false;
+    const $=id=>document.getElementById(id);const publicBase='https://buehringnealeyso460-wq.github.io/friend-portfolio-template/';let gallery;let storageLoading=false;
     const showStatus=(id,text,bad=false)=>{$(id).textContent=text;$(id).style.color=bad?'#ffaaa5':''};
     async function request(url,options){const response=await fetch(url,{cache:'no-store',...options});const result=await response.json();if(!response.ok)throw Error(result.error||'操作失败');return result}
     async function load(){const [data]=await Promise.all([request('/api/data'),loadStorage()]);gallery=data;for(const id of ['brandName','creativeLabel','eyebrow','heroTitle','intro','galleryTitle'])$(id).value=gallery.settings?.[id]||'';renderWorks()}
