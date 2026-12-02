@@ -119,6 +119,19 @@ const server = http.createServer(async (request, response) => {
       await saveGallery(data, file.sha, 'Update site text from local admin');
       return reply(response, 200, { ok: true });
     }
+    if (request.method === 'POST' && url.pathname === '/api/cover-video') {
+      const body = await readBody(request);
+      const content = String(body.content || '');
+      if (!/^[A-Za-z0-9+/]+={0,2}$/.test(content) || content.length > 56 * 1024 * 1024) {
+        return reply(response, 400, { error: '请选择 40MB 以内的 MP4 视频' });
+      }
+      const videoPath = `media/cover-${Date.now()}.mp4`;
+      await putFile(videoPath, content, 'Upload portfolio cover video');
+      const { file, data } = await getGallery();
+      data.settings = { ...data.settings, coverVideo: videoPath };
+      await saveGallery(data, file.sha, 'Update portfolio cover video');
+      return reply(response, 200, { ok: true, path: videoPath });
+    }
     if (request.method === 'POST' && url.pathname === '/api/add') {
       const body = await readBody(request);
       if (body.kind !== 'image') return reply(response, 400, { error: '本地文件上传只用于图片，视频请填写 B 站 BV 号' });

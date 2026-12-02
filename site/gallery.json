@@ -1,9 +1,14 @@
 {
   "settings": {
     "eyebrow": "YOUR-PORTFOLIO",
-    "heroTitle": "我的作品集展示",
-    "intro": "这里收藏着我的图片与视频作品。",
-    "galleryTitle": "作品展示"
+    "heroTitle": "让想象，\n有形可见。",
+    "intro": "以 AI 动画与影像创作，探索现实与想象之间的流动。",
+    "galleryTitle": "作品展示",
+    "brandName": "陈锦锋的作品馆",
+    "creativeLabel": "CJF",
+    "coverVideo": "media/cover-film.mp4",
+    "coverCaption": "A STUDY IN FORM & FLOW",
+    "marqueeText": "想象在流动 · 影像在生长 ·"
   },
   "items": []
 }

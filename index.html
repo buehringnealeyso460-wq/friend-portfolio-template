@@ -2,67 +2,42 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="description" content="黄华修的 AI 视觉与影视作品集">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#ffffff">
-  <title>黄华修的作品馆</title>
-  <link rel="stylesheet" href="editorial.css?v=11">
-  <link rel="stylesheet" href="gallery-white.css?v=2">
+  <meta name="description" content="陈锦锋的 AI 动画与影像作品馆">
+  <title>陈锦锋的作品馆</title>
+  <link rel="stylesheet" href="museum.css?v=1">
+  <script defer src="museum.js?v=1"></script>
 </head>
 <body>
-  <canvas class="ambient-canvas" aria-hidden="true"></canvas>
-  <div class="cursor-aura" aria-hidden="true"></div>
   <header class="site-header">
-    <a class="brand" id="brand-name" href="#work" aria-label="返回精选作品">黄华修的作品馆</a>
-    <p class="creative-label" id="creative-label">AI VISUAL ARTIST / FILMMAKER</p>
-    <nav class="primary-nav" aria-label="主导航">
-      <a class="is-current" id="work-link" href="#work">作品</a>
-      <button type="button" id="open-about">关于</button>
-    </nav>
+    <a class="brand" id="brand-name" href="#top">陈锦锋的作品馆</a>
+    <span class="brand-label" id="creative-label">CJF / AI ANIMATION</span>
+    <nav aria-label="主导航"><a href="#works">作品</a><a href="#about">关于</a></nav>
   </header>
-  <main id="work" class="portfolio-shell">
-    <img class="gallery-botanical gallery-botanical-left" src="botanical-sprig.svg" alt="" aria-hidden="true">
-    <img class="gallery-botanical gallery-botanical-right" src="botanical-sprig.svg" alt="" aria-hidden="true">
-    <section class="slider-view" id="slider-view" aria-label="精选作品浏览器">
-      <button class="deck-guide deck-guide-up" id="guide-to-images" type="button" hidden><span class="guide-line" aria-hidden="true"></span><small>向上浏览</small><strong>图片作品</strong></button>
-      <button class="peek peek-previous" id="peek-previous" type="button" aria-label="上一件作品"></button>
-      <div class="featured-header" aria-live="polite"><span id="featured-category">AI VISUAL</span><span class="featured-mode" id="featured-mode">IMAGE / PORTRAIT</span></div>
-      <div class="featured-composition" id="featured-composition">
-        <h1 class="featured-title-above" id="featured-title-above"></h1>
-        <h1 class="title-fragment title-left" id="title-left"></h1>
-        <button class="featured-frame" id="featured-frame" type="button" aria-label="查看作品详情">
-          <span class="film-corner corner-tl" aria-hidden="true"></span><span class="film-corner corner-tr" aria-hidden="true"></span><span class="film-corner corner-bl" aria-hidden="true"></span><span class="film-corner corner-br" aria-hidden="true"></span>
-          <span class="frame-scale scale-left" aria-hidden="true">610&nbsp;&nbsp;&nbsp;590&nbsp;&nbsp;&nbsp;570</span><span class="frame-scale scale-right" aria-hidden="true">610&nbsp;&nbsp;&nbsp;590&nbsp;&nbsp;&nbsp;570</span><span class="focus-mark" aria-hidden="true"></span>
-          <span class="featured-media" id="featured-media"></span>
-        </button>
-        <h1 class="title-fragment title-right" id="title-right"></h1>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-topline reveal"><span>AI ANIMATION &amp; VISUAL ART</span><span>独立影像作品馆 · 2026</span></div>
+      <div class="hero-heading reveal"><div><span class="section-kicker">01 / PORTFOLIO</span><h1 id="hero-title">让想象，<br>有形可见。</h1></div><p id="hero-intro">以 AI 动画与影像创作，探索现实与想象之间的流动。</p></div>
+      <div class="film-wrap reveal">
+        <div class="film-frame">
+          <video id="cover-video" autoplay muted loop playsinline preload="metadata" aria-label="作品馆封面视频"></video>
+          <span class="film-caption" id="cover-caption">A STUDY IN FORM &amp; FLOW</span>
+          <button id="sound-toggle" class="sound-toggle" type="button" aria-label="开启封面视频声音">声音：关闭</button>
+        </div>
+        <div class="film-foot"><span>FEATURED FILM / 封面影像</span><span>向下探索 <span aria-hidden="true">↓</span></span></div>
       </div>
-      <div class="featured-info"><span class="work-number" id="work-number">01.</span><span class="work-title" id="work-title"></span><span class="work-year" id="work-year">—</span></div>
-      <button class="peek peek-next" id="peek-next" type="button" aria-label="下一件作品"></button>
-      <button class="deck-guide deck-guide-down" id="guide-to-videos" type="button"><strong>视频作品</strong><small>向下浏览</small><span class="guide-line" aria-hidden="true"></span></button>
     </section>
-    <section class="archive-view" id="archive-view" hidden aria-label="作品列表">
-      <header class="archive-heading"><div><span class="micro-label">ARCHIVE / 全部作品</span><h1 id="archive-title">作品展示</h1></div><div class="archive-intro"><p id="archive-statement"></p><p id="archive-description"></p></div></header>
-      <div class="archive-list" id="archive-list"></div>
+    <div class="marquee" aria-label="创作标语"><div class="marquee-track" aria-hidden="true"><span class="marquee-copy">想象在流动 · 影像在生长 ·&nbsp;</span><span class="marquee-copy">想象在流动 · 影像在生长 ·&nbsp;</span></div></div>
+    <section class="works-section" id="works" aria-labelledby="works-title">
+      <div class="section-head reveal"><div><span class="section-kicker">02 / SELECTED WORKS</span><h2 id="works-title">作品展示</h2></div><p>一帧一景，记录每一次创作实验。</p></div>
+      <div class="work-toolbar"><span id="works-count">0 件作品</span><div class="work-filters" role="group" aria-label="筛选作品"><button class="active" type="button" data-filter="all">全部</button><button type="button" data-filter="image">图片</button><button type="button" data-filter="video">影像</button></div></div>
+      <div class="works-grid" id="works-grid"></div>
+      <div class="works-empty" id="works-empty"><span class="section-kicker">THE GALLERY</span><p>作品，即将入展。</p><small>你的作品上传后会在这里呈现。</small></div>
     </section>
-    <section class="about-view" id="about-view" hidden aria-label="关于创作者"><span class="micro-label">ABOUT / 关于</span><h1 id="about-title">黄华修的作品馆</h1><p id="about-description"></p><button type="button" class="text-button" id="about-back">返回作品</button></section>
-    <div class="empty-state" id="empty-state" hidden><span class="empty-eyebrow">THE GALLERY</span><strong>留一处空间，等待作品入展。</strong><span class="empty-detail">当前筛选条件下暂无作品</span></div>
+    <section class="about-section" id="about" aria-labelledby="about-title"><span class="section-kicker reveal">03 / ABOUT</span><div class="about-inner reveal"><h2 id="about-title">在光影之间，<br>保留想象的呼吸。</h2><div><p id="about-copy">这里收藏着我的图片与视频作品。</p><a href="#top">返回顶部 <span aria-hidden="true">↑</span></a></div></div></section>
   </main>
-  <footer class="portfolio-controls">
-    <div class="deck-indicator" id="deck-indicator">IMAGE COLLECTION</div>
-    <div class="step-controls" role="group" aria-label="作品切换"><button type="button" id="previous-work" aria-label="上一件作品">PREV</button><span id="work-progress">01 / 10</span><button type="button" id="next-work" aria-label="下一件作品">NEXT</button></div>
-    <div class="filter-controls">
-      <div class="filter-group" id="media-filters" role="group" aria-label="作品类型"><button type="button" class="is-active" data-filter="all">全部</button><button type="button" data-filter="image">图片</button><button type="button" data-filter="video">影视</button></div>
-      <div class="filter-group secondary-filters" id="production-filters" role="group" aria-label="制作方式"><button type="button" class="is-active" data-filter="all">全部方式</button></div>
-    </div>
-  </footer>
-  <dialog id="viewer" aria-labelledby="viewer-title">
-    <button class="close" type="button" aria-label="关闭详情">关闭</button><div id="viewer-media"></div>
-    <div class="viewer-copy"><div><span id="viewer-meta"></span><h2 id="viewer-title"></h2><p id="viewer-description"></p></div><span id="viewer-category"></span></div>
-  </dialog>
-  <script defer src="ambient.js?v=3"></script>
-  <script defer src="editorial-gallery.js?v=13"></script>
+  <footer class="site-footer"><span id="footer-brand">陈锦锋的作品馆</span><span>AI ANIMATION &amp; VISUAL ART</span><span>© <span id="year">2026</span></span></footer>
+  <dialog id="viewer" aria-labelledby="viewer-title"><button class="viewer-close" type="button" aria-label="关闭作品详情">关闭 ×</button><div class="viewer-media" id="viewer-media"></div><div class="viewer-details"><div><span id="viewer-meta"></span><h2 id="viewer-title"></h2><p id="viewer-description"></p></div><span id="viewer-category"></span></div></dialog>
 </body>
 </html>
-
-
