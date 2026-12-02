@@ -10,5 +10,21 @@
     "coverCaption": "A STUDY IN FORM & FLOW",
     "marqueeText": "想象在流动 · 影像在生长 ·"
   },
-  "items": []
+  "items": [
+    {
+      "id": "x2x71sh721amx5k8gme",
+      "title": "雅思兰黛广告",
+      "year": "2026",
+      "category": "影视作品",
+      "description": "",
+      "type": "video",
+      "kind": "short",
+      "production": "ai",
+      "provider": "bilibili",
+      "bvid": "BV1swyZzAECw",
+      "page": 1,
+      "thumbnail": "media/video-covers/1796181741912-rhnyxn.webp",
+      "mobileThumbnail": "media/video-covers/1796181741912-rhnyxn-mobile.webp"
+    }
+  ]
 }
