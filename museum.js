@@ -17,6 +17,7 @@ function applySettings(settings) {
   $('brand-name').textContent = brand;
   $('footer-brand').textContent = brand;
   $('creative-label').textContent = settings.creativeLabel || 'AI ANIMATION';
+  $('hero-eyebrow').textContent = settings.eyebrow || 'AI ANIMATION & VISUAL ART';
   $('hero-title').textContent = settings.heroTitle || '让想象，\n有形可见。';
   $('hero-intro').textContent = settings.intro || '以 AI 动画与影像创作，探索现实与想象之间的流动。';
   $('works-title').textContent = settings.galleryTitle || '作品展示';
