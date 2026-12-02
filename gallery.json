@@ -25,6 +25,21 @@
       "page": 1,
       "thumbnail": "media/video-covers/1796181741912-rhnyxn.webp",
       "mobileThumbnail": "media/video-covers/1796181741912-rhnyxn-mobile.webp"
+    },
+    {
+      "id": "c9tt9yotpuamx5kuv6p",
+      "title": "徐州保卫战",
+      "year": "2026",
+      "category": "影视作品",
+      "description": "",
+      "type": "video",
+      "kind": "short",
+      "production": "ai",
+      "provider": "bilibili",
+      "bvid": "BV1KFyZzvE1w",
+      "page": 1,
+      "thumbnail": "media/video-covers/1796182785521-ikw79y.webp",
+      "mobileThumbnail": "media/video-covers/1796182785521-ikw79y-mobile.webp"
     }
   ]
 }
